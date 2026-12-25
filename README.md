@@ -6,7 +6,7 @@ It stops after 3 attempts and explains what went wrong if it still fails.
 
 **Generate → Execute → Observe → Repair**
 
-> Status: early development (Phase 0, project setup). The agent does not work yet.
+> Status: early development (Phase 0 complete). The agent does not work yet.
 
 ## Setup (macOS, Apple Silicon)
 
@@ -31,7 +31,7 @@ Generated code never runs directly on the host machine, only inside a container.
 
 ## Progress
 
-- [ ] Phase 0: Project setup
+- [x] Phase 0: Project setup
 - [ ] Phase 1: Configuration and secrets
 - [ ] Phase 2: Docker sandbox
 - [ ] Phase 3: LLM clients and cost tracking
