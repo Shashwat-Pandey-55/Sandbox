@@ -19,6 +19,18 @@ source .venv/bin/activate
 python3 -m pip install -r requirements.txt
 ```
 
+## Configuration
+
+Settings live in a private `.env` file, which Git ignores:
+
+```zsh
+cp .env.example .env
+python3 -m agent.config    # show the settings in use (the API key stays hidden)
+```
+
+`.env.example` lists every setting. Set `LLM_PROVIDER` to `deepseek` or `ollama`
+to switch models.
+
 ## Run the tests
 
 ```zsh
