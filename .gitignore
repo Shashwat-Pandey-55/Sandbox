@@ -1,0 +1,15 @@
+# Secrets: never commit these
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Files the agent generates when it runs
+outputs/
+logs/
+
+# macOS
+.DS_Store
